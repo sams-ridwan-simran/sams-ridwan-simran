@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sams Ridwan Simran | UI/UX Designer</title>
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { poppins: ['Poppins', 'sans-serif'], inter: ['Inter', 'sans-serif'] },
+          colors: { brand: { 500: '#6366f1', 600: '#4f46e5' } }
+        }
+      }
+    }
+  </script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-gray-800 antialiased overflow-x-hidden transition-colors duration-300">
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex-shrink-0 font-poppins font-bold text-xl tracking-wider text-brand-600 dark:text-brand-500">
+          SIMRAN.UX</div>
+        <div class="hidden md:flex space-x-6 text-sm font-medium">
+          <a href="#home" class="hover:text-brand-500 transition">Home</a>
+          <a href="#about" class="hover:text-brand-500 transition">About</a>
+          <a href="#skills" class="hover:text-brand-500 transition">Skills</a>
+          <a href="#portfolio" class="hover:text-brand-500 transition">Portfolio</a>
+          <a href="#resume" class="hover:text-brand-500 transition">Resume</a>
+          <a href="#contact" class="hover:text-brand-500 transition">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+          <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+            <i class="fas fa-moon dark:hidden"></i>
+            <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+          </button>
+          <button class="md:hidden text-2xl focus:outline-none" id="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-4 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto text-center" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="profile-img-container mb-8">
+        <img src="Gemini_Generated_Image_9opke19opke19opk.png" alt="SAMS RIDWAN SIMRAN"
+          class="w-40 h-40 object-cover rounded-full border-4 border-white dark:border-gray-800 shadow-2xl transition-transform duration-500 hover:rotate-3">
+      </div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm <span class="text-brand-600 dark:text-brand-500">Sams
+          Ridwan Simran</span></h1>
+      <div class="text-xl md:text-2xl font-medium text-gray-600 dark:text-gray-300 mb-6 h-8">
+        I am a <span id="typed-text" class="text-brand-600 dark:text-brand-500"></span>
+      </div>
+      <p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-400 mb-8">Designing Intuitive, User-Centered & Engaging
+        Digital Experiences.</p>
+      <div class="flex flex-wrap justify-center gap-4 mb-8">
+        <a href="SAMS RIDWAN SIMRAN Resume.pdf" download
+          class="px-8 py-3 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-500 transition shadow-lg hover:shadow-brand-500/50">
+          <i class="fas fa-download mr-2"></i> Download Resume
+        </a>
+        <a href="#portfolio"
+          class="px-8 py-3 rounded-full border border-gray-300 dark:border-gray-600 font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition shadow-lg glass">View
+          Portfolio</a>
+        <a href="#contact"
+          class="px-8 py-3 rounded-full border border-gray-300 dark:border-gray-600 font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition shadow-lg glass">Hire
+          Me</a>
+      </div>
+      <div class="flex justify-center gap-6 text-2xl text-gray-600 dark:text-gray-400">
+        <a href="#" class="hover:text-[#0077b5] transition"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="hover:text-[#1769ff] transition"><i class="fab fa-behance"></i></a>
+        <a href="#" class="hover:text-[#ea4c89] transition"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="hover:text-[#e1306c] transition"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:simran12@gmail.com" class="hover:text-brand-500 transition"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VIDEO ========== -->
+  <section class="py-16 px-4">
+    <div class="max-w-4xl mx-auto" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-center mb-8">Introduction <span class="text-brand-500">Video</span></h2>
+      <div class="glass p-4 rounded-2xl shadow-xl">
+        <div class="video-container">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/35UhLZidVKs?si=WbDBNtq_jmosT9PW"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-20 px-4 relative">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">About <span
+          class="text-brand-500">Me</span></h2>
+      <div class="glass p-8 md:p-12 rounded-3xl shadow-xl" data-aos="fade-up" data-aos-delay="100">
+        <p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300 mb-6">
+          As a passionate UI/UX Designer, I thrive at the intersection of logical problem-solving and creative visual
+          design. My approach is heavily rooted in <strong>User-Centered Design</strong> and <strong>Design
+            Thinking</strong>, ensuring that every interface I craft is not only visually stunning but fundamentally
+          intuitive.
+        </p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+          <div
+            class="flex items-center gap-2 p-3 bg-white/50 dark:bg-gray-800/50 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+            <i class="fas fa-mobile-alt text-brand-500"></i> Responsive Design</div>
+          <div
+            class="flex items-center gap-2 p-3 bg-white/50 dark:bg-gray-800/50 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+            <i class="fas fa-sitemap text-brand-500"></i> Wireframing</div>
+          <div
+            class="flex items-center gap-2 p-3 bg-white/50 dark:bg-gray-800/50 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+            <i class="fas fa-universal-access text-brand-500"></i> Accessibility</div>
+          <div
+            class="flex items-center gap-2 p-3 bg-white/50 dark:bg-gray-800/50 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+            <i class="fas fa-search text-brand-500"></i> User Research</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">My <span
+          class="text-brand-500">Skills</span></h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="glass p-8 rounded-3xl" data-aos="fade-right">
+          <h3 class="text-2xl font-semibold mb-6 flex items-center gap-2"><i class="fas fa-pen-nib text-brand-500"></i>
+            Design Expertise</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium">UI/UX Design</span><span>95%</span></div>
+              <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+                <div class="bg-brand-500 h-2.5 rounded-full progress-bar-fill" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium">Wireframing &
+                  Prototyping</span><span>90%</span></div>
+              <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+                <div class="bg-brand-500 h-2.5 rounded-full progress-bar-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium">Mobile & Web App
+                  Design</span><span>92%</span></div>
+              <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+                <div class="bg-brand-500 h-2.5 rounded-full progress-bar-fill" style="width: 92%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="glass p-8 rounded-3xl" data-aos="fade-left">
+          <h3 class="text-2xl font-semibold mb-6 flex items-center gap-2"><i
+              class="fas fa-laptop-code text-brand-500"></i> Tools & Frontend</h3>
+          <div class="flex flex-wrap gap-3">
+            <span
+              class="px-4 py-2 bg-white/60 dark:bg-gray-800/60 rounded-full border border-gray-200 dark:border-gray-700 shadow-sm"><i
+                class="fab fa-figma text-[#F24E1E]"></i> Figma</span>
+            <span
+              class="px-4 py-2 bg-white/60 dark:bg-gray-800/60 rounded-full border border-gray-200 dark:border-gray-700 shadow-sm"><i
+                class="fas fa-bezier-curve text-[#FF61F6]"></i> Adobe XD</span>
+            <span
+              class="px-4 py-2 bg-white/60 dark:bg-gray-800/60 rounded-full border border-gray-200 dark:border-gray-700 shadow-sm"><i
+                class="fas fa-image text-[#31A8FF]"></i> Photoshop</span>
+            <span
+              class="px-4 py-2 bg-white/60 dark:bg-gray-800/60 rounded-full border border-gray-200 dark:border-gray-700 shadow-sm"><i
+                class="fab fa-html5 text-[#E34F26]"></i> HTML5 / CSS3</span>
+            <span
+              class="px-4 py-2 bg-white/60 dark:bg-gray-800/60 rounded-full border border-gray-200 dark:border-gray-700 shadow-sm"><i
+                class="fab fa-bootstrap text-[#7952B3]"></i> Bootstrap/Tailwind</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Featured <span
+          class="text-brand-500">Projects</span></h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="glass rounded-2xl overflow-hidden hover-zoom group" data-aos="fade-up">
+          <div class="h-48 bg-gray-300 dark:bg-gray-700 flex items-center justify-center relative overflow-hidden"><i
+              class="fas fa-shopping-bag text-5xl text-gray-400 opacity-50 group-hover:scale-110 transition-transform duration-500"></i>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">E-Commerce Mobile App UI</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">Modern shopping application UI with intuitive
+              navigation and seamless checkout.</p>
+            <div class="flex gap-2 mb-4"><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Figma</span><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Photoshop</span></div>
+            <div class="flex gap-3"><a href="#" class="text-sm font-medium text-brand-500 hover:underline">View Case
+                Study</a><a href="https://figma.com" target="_blank"
+                class="text-sm font-medium text-gray-500 hover:text-gray-800 dark:hover:text-white">Prototype <i
+                  class="fas fa-external-link-alt text-xs"></i></a></div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl overflow-hidden hover-zoom group" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-48 bg-gray-300 dark:bg-gray-700 flex items-center justify-center relative overflow-hidden"><i
+              class="fas fa-hamburger text-5xl text-gray-400 opacity-50 group-hover:scale-110 transition-transform duration-500"></i>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Food Delivery App UI</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">Designed a food ordering experience featuring
+              modern interface and engaging visual hierarchy.</p>
+            <div class="flex gap-2 mb-4"><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Figma</span><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Adobe XD</span></div>
+            <div class="flex gap-3"><a href="#" class="text-sm font-medium text-brand-500 hover:underline">View Case
+                Study</a><a href="https://figma.com" target="_blank"
+                class="text-sm font-medium text-gray-500 hover:text-gray-800 dark:hover:text-white">Prototype <i
+                  class="fas fa-external-link-alt text-xs"></i></a></div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl overflow-hidden hover-zoom group" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-48 bg-gray-300 dark:bg-gray-700 flex items-center justify-center relative overflow-hidden"><i
+              class="fas fa-wallet text-5xl text-gray-400 opacity-50 group-hover:scale-110 transition-transform duration-500"></i>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Banking Dashboard UI</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-400 mb-4">Responsive fintech dashboard with transaction
+              management and clean layouts.</p>
+            <div class="flex gap-2 mb-4"><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Figma</span><span
+                class="text-xs px-2 py-1 bg-brand-100 text-brand-600 rounded">Illustrator</span></div>
+            <div class="flex gap-3"><a href="#" class="text-sm font-medium text-brand-500 hover:underline">View Case
+                Study</a><a href="https://figma.com" target="_blank"
+                class="text-sm font-medium text-gray-500 hover:text-gray-800 dark:hover:text-white">Prototype <i
+                  class="fas fa-external-link-alt text-xs"></i></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESUME ========== -->
+  <section id="resume" class="py-20 px-4 relative">
+    <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+      <h2 class="text-3xl md:text-4xl font-bold mb-8">My <span class="text-brand-500">Resume</span></h2>
+      <div class="glass p-8 rounded-3xl shadow-xl">
+        <div class="mb-8">
+          <i class="fas fa-file-pdf text-6xl text-red-500 mb-4"></i>
+          <h3 class="text-2xl font-bold">SAMS RIDWAN SIMRAN</h3>
+          <p class="text-gray-600 dark:text-gray-400">UI/UX Designer</p>
+          <p class="text-sm text-gray-500 mt-2">B.Sc. in Computer Science & Engineering - AIUB</p>
+        </div>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="SAMS RIDWAN SIMRAN Resume.pdf" download="SAMS RIDWAN SIMRAN Resume.pdf"
+            class="px-8 py-3 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-500 transition shadow-lg flex items-center justify-center"><i
+              class="fas fa-download mr-2"></i> Download Resume</a>
+          <a href="SAMS RIDWAN SIMRAN Resume.pdf" target="_blank"
+            class="px-8 py-3 rounded-full border border-gray-300 dark:border-gray-600 font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition shadow-lg glass flex items-center justify-center"><i
+              class="fas fa-eye mr-2"></i> View Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Get in <span
+          class="text-brand-500">Touch</span></h2>
+      <div class="grid md:grid-cols-5 gap-8">
+        <div class="md:col-span-2 space-y-6" data-aos="fade-right">
+          <div class="glass p-6 rounded-2xl flex items-center gap-4">
+            <div
+              class="w-12 h-12 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center text-xl shadow-inner">
+              <i class="fas fa-envelope"></i></div>
+            <div>
+              <h4 class="font-bold">Email</h4><a href="mailto:simran12@gmail.com"
+                class="text-gray-600 dark:text-gray-400 hover:text-brand-500">simran12@gmail.com</a>
+            </div>
+          </div>
+          <div class="glass p-6 rounded-2xl flex items-center gap-4">
+            <div
+              class="w-12 h-12 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center text-xl shadow-inner">
+              <i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 class="font-bold">Location</h4>
+              <p class="text-gray-600 dark:text-gray-400">Dhaka, Bangladesh</p>
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-3 glass p-8 rounded-3xl" data-aos="fade-left">
+          <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+            <div class="grid grid-cols-2 gap-4 mb-4">
+              <div><label class="block text-sm font-medium mb-1">Name</label><input type="text"
+                  class="w-full px-4 py-2 rounded-lg bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                  required></div>
+              <div><label class="block text-sm font-medium mb-1">Email</label><input type="email"
+                  class="w-full px-4 py-2 rounded-lg bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                  required></div>
+            </div>
+            <div class="mb-4"><label class="block text-sm font-medium mb-1">Subject</label><input type="text"
+                class="w-full px-4 py-2 rounded-lg bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                required></div>
+            <div class="mb-6"><label class="block text-sm font-medium mb-1">Message</label><textarea rows="4"
+                class="w-full px-4 py-2 rounded-lg bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                required></textarea></div>
+            <button type="submit"
+              class="w-full py-3 rounded-xl bg-brand-600 text-white font-bold hover:bg-brand-500 transition shadow-lg">Send
+              Message <i class="fas fa-paper-plane ml-2"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="glass py-8 mt-20 border-t border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold font-poppins mb-4 tracking-wider text-brand-600 dark:text-brand-500">SIMRAN.UX</h3>
+      <div class="flex justify-center gap-6 text-xl text-gray-600 dark:text-gray-400 mb-6">
+        <a href="#" class="hover:text-brand-500 transition"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="hover:text-brand-500 transition"><i class="fab fa-behance"></i></a>
+        <a href="#" class="hover:text-brand-500 transition"><i class="fab fa-dribbble"></i></a>
+      </div>
+      <p class="text-sm text-gray-500">&copy; 2026 SAMS RIDWAN SIMRAN. Designed & Crafted by SAMS RIDWAN SIMRAN.</p>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
